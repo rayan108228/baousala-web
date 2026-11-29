@@ -1,0 +1,736 @@
+{
+  "brand": {
+    "name": "Baousala",
+    "tagline": "La boussole IA de la vie étudiante à AUI"
+  },
+  "nav": {
+    "home": "Accueil",
+    "ask": "Demander à Baousala",
+    "radar": "Radar d'opportunités",
+    "schedule": "Vérif. emploi du temps",
+    "speakup": "Exprimez-vous",
+    "map": "Carte du campus",
+    "safety": "Sécurité",
+    "feedback": "Avis",
+    "menu": "Menu",
+    "close": "Fermer",
+    "profile": "Profil",
+    "language": "Langue",
+    "signOut": "Se déconnecter",
+    "roles": {
+      "student": "Étudiant",
+      "staff": "Personnel"
+    }
+  },
+  "desc": {
+    "home": "Votre journée à AUI, au même endroit.",
+    "ask": "Posez n'importe quelle question sur AUI. Les réponses viennent du Catalogue et du Guide de l'étudiant.",
+    "radar": "Événements, compétitions et dates limites qui correspondent à vos intérêts.",
+    "schedule": "Ajoutez vos cours et voyez quels événements tombent en même temps.",
+    "speakup": "Signalez un problème ou proposez une idée, anonymement si vous préférez.",
+    "map": "Chaque bâtiment, bureau, restaurant et bureau de professeur en 3D.",
+    "safety": "Qui appeler et que faire en cas d'urgence.",
+    "feedback": "Un problème sur Baousala ? Dites-le-nous."
+  },
+  "home": {
+    "greeting": "Bienvenue sur Baousala",
+    "sub": "Aucun étudiant perdu.",
+    "explore": "Ouvrir"
+  },
+  "landing": {
+    "signIn": "Se connecter",
+    "badge": "Créé par des étudiants d'AUI · Hackathon neoCedrus 2026",
+    "title1": "Aucun étudiant",
+    "title2": "perdu.",
+    "lead": "Baousala est la boussole IA de la vie étudiante à Al Akhawayn. Posez toutes vos questions sur AUI, ne ratez plus aucune opportunité, trouvez n'importe quel bureau et faites entendre votre voix.",
+    "ctaStudent": "Je suis étudiant",
+    "ctaStaff": "Je fais partie du personnel",
+    "communityOnly": "Réservé à la communauté AUI. Connectez-vous pour accéder à toutes les sections.",
+    "compassHint": "Cliquez sur une direction",
+    "featuresTitle": "Tout ce dont vous avez besoin à AUI, au même endroit",
+    "featuresSub": "Sept sections, une seule boussole.",
+    "locked": "Connectez-vous pour l'utiliser",
+    "howTitle": "Comment ça marche",
+    "howSub": "Une étudiante qui veut partir en échange :",
+    "how": [
+      {
+        "t": "Fixez vos objectifs",
+        "d": "Dites à Baousala ce que vous voulez : un échange, un hackathon, un stage."
+      },
+      {
+        "t": "Baousala lit votre boîte mail",
+        "d": "Il garde les annonces qui correspondent à vos objectifs et les trie par date limite."
+      },
+      {
+        "t": "Vérifiez votre emploi du temps",
+        "d": "Il vous prévient quand un événement tombe pendant un cours, et à quel point il est important."
+      },
+      {
+        "t": "Trouvez le chemin",
+        "d": "Il montre le bureau sur la carte 3D du campus et qui contacter."
+      }
+    ],
+    "rolesTitle": "Une application, deux côtés",
+    "student": {
+      "title": "Pour les étudiants",
+      "items": [
+        "Posez à Baousala n'importe quelle question sur AUI",
+        "Recevez les opportunités qui correspondent à vos intérêts",
+        "Voyez quels événements tombent pendant vos cours",
+        "Signalez un problème ou proposez une idée, anonymement si vous voulez",
+        "Trouvez n'importe quel bâtiment, bureau ou professeur sur la carte 3D"
+      ],
+      "cta": "Se connecter en tant qu'étudiant"
+    },
+    "staff": {
+      "title": "Pour le personnel",
+      "items": [
+        "Suivez chaque signalement et suggestion et votez pour les meilleurs",
+        "Vue du bureau : voyez ce qui a été envoyé à votre bureau et répondez",
+        "Les noms des expéditeurs anonymes ne sont jamais enregistrés"
+      ],
+      "cta": "Se connecter en tant que personnel"
+    },
+    "privacyTitle": "Vos données vous appartiennent. Pas à AUI. Pas à nous.",
+    "privacy": [
+      {
+        "t": "Anonyme si vous le voulez",
+        "d": "Les signalements et les idées peuvent être envoyés sans votre nom."
+      },
+      {
+        "t": "Aucune donnée de santé enregistrée",
+        "d": "Si vous traversez une période difficile, Baousala vous oriente vers le bon service sans rien enregistrer."
+      },
+      {
+        "t": "Vous décidez pour Outlook",
+        "d": "La lecture de vos e-mails est facultative et vous pouvez la désactiver à tout moment."
+      }
+    ],
+    "emergency": "Urgence sur le campus ? Appelez la Sécurité : poste 2222 · 05 35 86 22 22",
+    "footer": "Un projet étudiant pour le Hackathon neoCedrus 2026. Ce n'est pas un service officiel de l'Université Al Akhawayn.",
+    "sources": "Informations tirées du Guide de l'étudiant AUI 2026–2027 et du Catalogue AUI 2025–2026.",
+    "openApp": "Ouvrir Baousala"
+  },
+  "login": {
+    "title": "Se connecter",
+    "welcomeBack": "Bon retour",
+    "createTitle": "Créez votre compte",
+    "roleQ": "Je suis",
+    "as": {
+      "student": "Étudiant",
+      "staff": "Personnel"
+    },
+    "tabs": {
+      "signin": "Se connecter",
+      "signup": "Créer un compte"
+    },
+    "microsoft": "Continuer avec Microsoft 365",
+    "demo": "Démo",
+    "orEmail": "ou utilisez votre e-mail",
+    "fullName": "Nom complet",
+    "email": "E-mail",
+    "emailHint": "Utilisez votre e-mail AUI (@aui.ma)",
+    "password": "Mot de passe",
+    "confirm": "Confirmer le mot de passe",
+    "show": "Afficher",
+    "hide": "Masquer",
+    "office": "Votre bureau",
+    "chooseOffice": "Choisissez votre bureau",
+    "admin": "Admin (tous les bureaux)",
+    "remember": "Se souvenir de moi",
+    "submitIn": "Se connecter",
+    "submitUp": "Créer le compte",
+    "noAccount": "Nouveau sur Baousala ?",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "back": "Retour à l’accueil",
+    "rules": {
+      "length": "Utilisez au moins 8 caractères",
+      "tooLong": "Utilisez 100 caractères au maximum",
+      "letter": "Ajoutez au moins une lettre",
+      "number": "Ajoutez au moins un chiffre",
+      "symbol": "Ajoutez au moins un symbole (comme ! # @ ?)",
+      "spaces": "Ne commencez pas et ne terminez pas par un espace",
+      "common": "Ce mot de passe est trop courant. Choisissez-en un plus difficile",
+      "personal": "N’utilisez pas votre nom ou votre e-mail dans le mot de passe",
+      "mismatch": "Les mots de passe ne correspondent pas. Réessayez."
+    },
+    "errors": {
+      "badCredentials": "E-mail ou mot de passe incorrect.",
+      "tooMany": "Trop de tentatives. Réessayez dans {{min}} min.",
+      "wrongRole": "Ce compte est un compte {{role}}. Choisissez « {{role}} » en haut.",
+      "emailTaken": "Un compte existe déjà avec cet e-mail. Connectez-vous.",
+      "useMicrosoft": "Ce compte utilise la connexion Microsoft. Utilisez le bouton Microsoft.",
+      "usePassword": "Cet e-mail a déjà un compte avec mot de passe. Connectez-vous avec votre mot de passe.",
+      "auiEmail": "Utilisez votre e-mail AUI (@aui.ma).",
+      "office": "Choisissez votre bureau.",
+      "invalid": "Vérifiez les champs : {{fields}}.",
+      "password": "Votre mot de passe ne respecte pas les règles.",
+      "generic": "Une erreur est survenue. Réessayez.",
+      "network": "Impossible de joindre le serveur Baousala. Est-il lancé ?",
+      "staffCode": "Code d’invitation du personnel incorrect."
+    },
+    "ms": {
+      "title": "Microsoft 365 – mode démo",
+      "body": "La vraie connexion Microsoft 365 nécessite l’accord du service informatique d’AUI. En attendant, cette démo ouvre votre compte Baousala et le relie à une boîte mail AUI d’exemple construite à partir de vraies annonces.",
+      "cont": "Continuer",
+      "cancel": "Annuler",
+      "auiEmail": "E-mail AUI"
+    },
+    "consent": {
+      "step": "Dernière étape",
+      "title": "Autoriser Baousala à lire votre Outlook ?",
+      "body": "Baousala peut lire vos e-mails et votre calendrier Outlook pour trouver les événements, compétitions et dates limites qui correspondent à vos intérêts, et vous prévenir des conflits avec vos cours.",
+      "points": [
+        "Utilisé uniquement pour le Radar d’opportunités et ses rappels",
+        "Vos e-mails ne sont jamais partagés avec AUI ni avec personne",
+        "Vous pouvez le désactiver à tout moment dans votre profil"
+      ],
+      "check": "J’accepte que Baousala accède à mon compte Outlook.",
+      "skip": "Si vous ne cochez pas, vous pouvez quand même utiliser Baousala, mais le Radar d’opportunités sera verrouillé.",
+      "cont": "Continuer vers Baousala"
+    },
+    "side": {
+      "title": "La boussole IA de la vie étudiante à AUI",
+      "points": [
+        "Des réponses tirées du Catalogue et du Guide de l’étudiant",
+        "Des opportunités adaptées à vos objectifs",
+        "Signalez des problèmes et partagez des idées, anonymement si vous voulez"
+      ],
+      "note": "Un projet étudiant pour le Hackathon neoCedrus 2026. Ce n’est pas un service officiel d’AUI."
+    },
+    "staffCode": "Code d’invitation du personnel",
+    "staffCodeHint": "Demandez le code à l’administrateur de Baousala. Les étudiants ne peuvent pas créer de compte personnel.",
+    "staffCodeMsHint": "Nécessaire seulement à la création d’un compte personnel."
+  },
+  "common": {
+    "comingSoon": "En construction à l'étape {{task}}"
+  },
+  "ask": {
+    "sub": "Des réponses tirées du Guide de l’étudiant 2026–2027, du Catalogue 2025–2026 et d’aui.ma, avec les sources.",
+    "placeholder": "Posez une question sur AUI…",
+    "send": "Envoyer",
+    "newChat": "Nouvelle discussion",
+    "suggestionsTitle": "Essayez de demander",
+    "suggestions": [
+      "Où se trouve le Centre de santé et quand est-il ouvert ?",
+      "Comment postuler pour un semestre d’échange ?",
+      "Que se passe-t-il si je manque trop de cours ?",
+      "Qui enseigne CSC 1401 et où est son bureau ?",
+      "J’ai perdu la clé de ma chambre. Que faire ?",
+      "Quelles sont les options de restauration sur le campus ?"
+    ],
+    "sources": "Sources",
+    "page": "p. {{page}}",
+    "privacy": "Ne partagez pas d’informations personnelles ou de santé. Les questions ne sont pas enregistrées.",
+    "thinking": "Recherche dans le Guide, le Catalogue et aui.ma…",
+    "you": "Vous",
+    "errors": {
+      "aiBusy": "L’IA est occupée. Réessayez dans un instant.",
+      "tooMany": "Vous posez des questions très vite. Attendez {{min}} min.",
+      "kbNotReady": "La base de connaissances de Baousala n’est pas encore prête.",
+      "network": "Impossible de joindre le serveur Baousala. Est-il lancé ?",
+      "generic": "Une erreur est survenue. Réessayez."
+    },
+    "kbTitle": "Ce que Baousala connaît",
+    "kb": [
+      "Guide de l’étudiant 2026–2027",
+      "Catalogue académique 2025–2026",
+      "823 pages d’aui.ma",
+      "189 profils de professeurs"
+    ],
+    "copy": "Copier",
+    "copied": "Copié",
+    "disclaimer": "Baousala peut se tromper. Vérifiez les détails importants auprès du bureau concerné."
+  },
+  "radar": {
+    "sub": "Événements, compétitions et dates limites de votre boîte mail qui correspondent à vos intérêts.",
+    "locked": {
+      "title": "Le Radar d’opportunités est verrouillé",
+      "body": "Le Radar doit lire vos e-mails Outlook pour trouver des opportunités pour vous. Vous avez choisi de ne pas l’autoriser à la connexion.",
+      "button": "Autoriser l’accès à Outlook",
+      "note": "Vous pouvez le désactiver à tout moment dans votre profil."
+    },
+    "pickTitle": "Qu’est-ce qui vous intéresse ?",
+    "pickSub": "Choisissez tout ce qui vous correspond. Baousala lira votre boîte mail et signalera ce qui compte pour vous.",
+    "otherPlaceholder": "Dites-le avec vos mots (ex. Model UN, photographie)…",
+    "save": "Enregistrer mes intérêts",
+    "editInterests": "Modifier mes intérêts",
+    "cancel": "Annuler",
+    "inbox": "Boîte mail AUI d’exemple (démo)",
+    "inboxTip": "De vraies annonces d’AUI sans les noms, en attendant l’accord du service informatique pour Microsoft 365.",
+    "notifyOn": "Activer les notifications",
+    "notifyOnDone": "Notifications activées",
+    "notifyBlocked": "Les notifications sont bloquées dans votre navigateur",
+    "stats": {
+      "important": "importants pour vous",
+      "deadline": "prochaine date limite",
+      "none": "Aucune date limite"
+    },
+    "importantTitle": "Important pour vous",
+    "otherTitle": "Autres annonces",
+    "noImportant": "Rien ne correspond à vos intérêts pour l’instant. Ajoutez d’autres intérêts.",
+    "importance": {
+      "high": "Importance élevée",
+      "medium": "Importance moyenne",
+      "low": "Importance faible"
+    },
+    "deadline": "Date limite",
+    "closed": "Clôturé",
+    "today": "Aujourd’hui",
+    "tomorrow": "Demain",
+    "inDays": "Dans {{n}} jours",
+    "ago": "Il y a {{n}} jours",
+    "allDay": "Toute la journée",
+    "why": "Pourquoi c’est important",
+    "readMore": "Lire l’e-mail",
+    "readLess": "Masquer l’e-mail",
+    "from": "De",
+    "new": "Nouveau",
+    "analyzing": "Lecture de votre boîte mail…",
+    "keywordsNote": "L’IA est occupée : ces résultats utilisent des mots-clés simples.",
+    "bell": {
+      "title": "Opportunités",
+      "empty": "Vous êtes à jour.",
+      "open": "Ouvrir le Radar d’opportunités",
+      "setup": "Choisissez vos intérêts pour recevoir des alertes."
+    },
+    "notif": {
+      "title": "Baousala : {{n}} nouvelle opportunité pour vous",
+      "title_other": "Baousala : {{n}} nouvelles opportunités pour vous"
+    },
+    "labels": {
+      "exchange": "Échange & études à l’étranger",
+      "internships": "Stages & emplois",
+      "entrepreneurship": "Entrepreneuriat & startups",
+      "hackathons": "Hackathons & programmation",
+      "competitions": "Compétitions & prix",
+      "ai_tech": "IA, données & tech",
+      "robotics": "Robotique & ingénierie",
+      "academic_support": "Tutorat & séances de révision",
+      "research": "Recherche & projets de fin d’études",
+      "clubs": "Clubs & vie étudiante",
+      "volunteering": "Bénévolat & communauté",
+      "sports": "Sports & athlétisme",
+      "arts_culture": "Arts & culture",
+      "workshops": "Ateliers & certificats",
+      "scholarships": "Bourses & aide financière",
+      "housing_deadlines": "Logement & dates d’inscription",
+      "wellness": "Bien-être & accompagnement",
+      "leadership": "Leadership & SGA",
+      "talks": "Conférences & débats",
+      "library": "Bibliothèque & espaces d’étude",
+      "other": "Autre"
+    }
+  },
+  "schedule": {
+    "sub": "Ajoutez vos cours et voyez quels événements vous manqueriez, et à quel point ils sont importants.",
+    "add": "Ajouter à mon emploi du temps",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "addTitle": "Ajouter à mon emploi du temps",
+    "editTitle": "Modifier",
+    "kinds": {
+      "class": "Cours",
+      "ta": "Séance avec TA",
+      "meeting": "Réunion",
+      "other": "Autre"
+    },
+    "titleLabel": "Nom",
+    "titlePh": "ex. CSC 1401 Computer Programming",
+    "days": "Jours",
+    "patterns": "Modèles rapides",
+    "start": "Début",
+    "end": "Fin",
+    "building": "Bâtiment",
+    "chooseBuilding": "Choisissez un bâtiment",
+    "room": "Salle",
+    "roomPh": "ex. 204",
+    "dayShort": {
+      "M": "Lun",
+      "T": "Mar",
+      "W": "Mer",
+      "R": "Jeu",
+      "F": "Ven",
+      "S": "Sam",
+      "U": "Dim"
+    },
+    "dayHelp": "Système américain : M T W R F S U (R = jeudi, U = dimanche).",
+    "online": "En ligne",
+    "library": "Bibliothèque Mohammed VI",
+    "sports": "Complexe sportif",
+    "bldg": "Bâtiment {{n}}",
+    "nab": "Bâtiment 16 (NAB)",
+    "conflictsTitle": "Événements que vous manqueriez",
+    "noConflicts": "Aucun conflit. Vous pouvez assister à tous les événements de votre boîte mail.",
+    "emptySchedule": "Votre emploi du temps est vide. Ajoutez vos cours pour vérifier les conflits.",
+    "sev": {
+      "clash": "Conflit",
+      "tight": "Serré",
+      "possible": "Conflit possible"
+    },
+    "sevText": {
+      "clash": "Vous ne pouvez pas assister à cet événement : il a lieu pendant {{item}}.",
+      "tight": "Seulement {{min}} minutes entre {{item}} et cet événement, dans un autre bâtiment.",
+      "possible": "Événement sur toute la journée, un jour où vous avez {{item}}. Vous pouvez peut-être y aller avant ou après."
+    },
+    "miss": "Vous manqueriez un événement d’{{level}}",
+    "notRated": "Importance pas encore évaluée",
+    "rateHint": "Choisissez vos intérêts dans le Radar d’opportunités pour voir l’importance de chaque événement.",
+    "lockedHint": "Autorisez l’accès à Outlook dans le Radar d’opportunités pour comparer vos cours avec vos événements.",
+    "openRadar": "Ouvrir le Radar d’opportunités",
+    "levels": {
+      "high": "importance élevée",
+      "medium": "importance moyenne",
+      "low": "importance faible"
+    },
+    "week": "Semaine du {{date}}",
+    "prev": "Semaine précédente",
+    "next": "Semaine suivante",
+    "thisWeek": "Cette semaine",
+    "allDay": "Toute la journée",
+    "mySchedule": "Mon emploi du temps",
+    "legendClass": "Votre emploi du temps",
+    "legendEvent": "Événement de la boîte mail",
+    "legendClash": "Conflit",
+    "errors": {
+      "invalid": "Vérifiez les jours et les heures (la fin doit être après le début).",
+      "tooManyItems": "Vous pouvez ajouter jusqu’à 40 éléments.",
+      "generic": "Une erreur est survenue. Réessayez."
+    }
+  },
+  "speakup": {
+    "sub": "Signalez un problème ou proposez une idée. Vous choisissez si votre nom est inclus.",
+    "tabs": {
+      "report": "Signaler un problème",
+      "idea": "Proposer une idée",
+      "mine": "Mes envois",
+      "track": "Suivi & votes",
+      "office": "Vue du bureau"
+    },
+    "staffOnly": "Personnel uniquement",
+    "q": {
+      "where": "Où est le problème ?",
+      "which": "Lequel exactement ?",
+      "choose": "Choisir…",
+      "spot": "Endroit précis (salle, étage, zone…)",
+      "spotPh": "ex. Salle 204, 2e étage",
+      "otherPlace": "Décrivez l’endroit",
+      "what": "Quel est le problème ?",
+      "whatPh": "Expliquez ce qui se passe, depuis quand, et comment cela vous affecte…",
+      "kind": "Quel type de suggestion ?",
+      "kindOther": "Quel domaine ?",
+      "forWhom": "Pour quel bureau ou lieu ?",
+      "notSure": "Je ne sais pas (l’équipe Baousala décidera)",
+      "idea": "Quelle est votre idée ?",
+      "ideaPh": "Décrivez votre idée et en quoi elle aiderait les étudiants…",
+      "sendAs": "Comment voulez-vous l’envoyer ?"
+    },
+    "cats": {
+      "dining": "Restauration",
+      "library": "Bibliothèque",
+      "office": "Bureau / service",
+      "classroom": "Salle de cours / bâtiment académique",
+      "residence": "Résidence",
+      "sports": "Installations sportives",
+      "public": "Espace public",
+      "other": "Autre"
+    },
+    "kinds": {
+      "event": "Idée d’événement",
+      "trip": "Idée de sortie",
+      "correction": "Correction",
+      "improvement": "Amélioration",
+      "policy": "Une règle qui n’a pas de sens",
+      "other": "Autre domaine"
+    },
+    "anon": {
+      "title": "Anonymement",
+      "desc": "Votre nom n’est jamais enregistré. Même le personnel et les créateurs de l’application ne peuvent pas savoir que c’est vous."
+    },
+    "named": {
+      "title": "Avec mon nom",
+      "desc": "Le bureau voit votre nom et votre e-mail et peut vous contacter."
+    },
+    "submit": "Envoyer",
+    "sending": "Vérification et envoi…",
+    "chars": "{{n}}/2000",
+    "min": "Au moins 10 caractères",
+    "sent": {
+      "title": "Envoyé !",
+      "body": "Votre message a été envoyé à : {{office}}.",
+      "code": "Votre code de suivi",
+      "codeHelp": "Gardez-le pour suivre votre envoi anonyme. Il est enregistré dans ce navigateur, dans « Mes envois ».",
+      "again": "Envoyer autre chose",
+      "see": "Voir mes envois"
+    },
+    "blocked": {
+      "title": "Non envoyé",
+      "body": "Votre message contient un langage inapproprié, il n’a donc pas été envoyé. Il a été supprimé et n’est parvenu à personne. Vous pouvez le réécrire avec respect.",
+      "retry": "Réécrire mon message"
+    },
+    "adminQueue": "Équipe Baousala (à transmettre)",
+    "status": {
+      "received": "Reçu",
+      "in_progress": "En cours",
+      "resolved": "Résolu",
+      "closed": "Fermé"
+    },
+    "response": "Réponse du bureau",
+    "noResponse": "Pas encore de réponse.",
+    "noMine": "Vous n’avez encore rien envoyé.",
+    "anonTag": "Anonyme",
+    "namedTag": "Avec mon nom",
+    "report": "Signalement",
+    "idea": "Idée",
+    "sentTo": "Envoyé à",
+    "votes": "{{n}} votes",
+    "upvote": "Voter",
+    "sender": "Expéditeur",
+    "track": {
+      "total": "Total",
+      "filters": "Filtres",
+      "all": "Tous",
+      "type": "Type",
+      "statusF": "Statut",
+      "officeF": "Bureau",
+      "sort": "Trier",
+      "newest": "Plus récents",
+      "votes": "Plus de votes",
+      "routeTo": "Transmettre au bureau",
+      "empty": "Aucun envoi ne correspond à ces filtres.",
+      "topOffices": "Bureaux les plus sollicités"
+    },
+    "officeView": {
+      "title": "Envois pour {{office}}",
+      "allOffices": "Tous les bureaux",
+      "choose": "Bureau",
+      "save": "Enregistrer la réponse",
+      "saved": "Enregistré",
+      "setStatus": "Statut",
+      "responsePh": "Écrivez ce que le bureau va faire…",
+      "empty": "Rien n’a encore été envoyé à ce bureau.",
+      "notYours": "Vous ne pouvez répondre qu’aux envois adressés à votre bureau."
+    },
+    "errors": {
+      "tooMany": "Vous envoyez trop vite. Attendez {{min}} min.",
+      "invalid": "Vérifiez le formulaire.",
+      "generic": "Une erreur est survenue. Réessayez."
+    }
+  },
+  "map": {
+    "search": "Chercher un bâtiment, un bureau, un restaurant ou un professeur…",
+    "cats": {
+      "safety": "Santé & sécurité",
+      "dining": "Restauration",
+      "academic": "Académique",
+      "office": "Services administratifs",
+      "residence": "Résidences",
+      "sports": "Sports",
+      "landmark": "Repères",
+      "unknown": "Autres bâtiments"
+    },
+    "inside": "Ce qu’il y a à l’intérieur",
+    "professors": "Bureaux des professeurs",
+    "profSearch": "Trouver un professeur dans ce bâtiment…",
+    "room": "Salle {{room}}",
+    "hours": "Permanences",
+    "hoursTBA": "Permanences : à annoncer",
+    "noHours": "Permanences non indiquées",
+    "profile": "Profil",
+    "directions": "Itinéraire",
+    "openGoogle": "Ouvrir dans Google Maps",
+    "noInfo": "Aucun détail sur ce bâtiment dans le Guide, le Catalogue ou aui.ma pour l’instant.",
+    "approx": "Position approximative (étiquette Google Maps ; ce nouveau bâtiment n’est pas encore dans les données de la carte).",
+    "source": "Source",
+    "results": "{{n}} résultats",
+    "noResults": "Aucun résultat.",
+    "view3d": "3D",
+    "view2d": "2D",
+    "reset": "Recentrer",
+    "close": "Fermer",
+    "back": "Retour",
+    "missingTitle": "Pas encore sur la carte",
+    "missingBody": "Le bâtiment 16 (NAB) n’est pas encore dans les données de la carte. {{n}} professeurs y ont leur bureau :",
+    "heightsNote": "Les hauteurs des bâtiments sont indicatives.",
+    "hint": "Cliquez sur un bâtiment pour voir ce qu’il contient. Zoomez pour voir les détails sur la carte.",
+    "building": "Bâtiment",
+    "prof": "Professeur",
+    "place": "Lieu",
+    "short": {
+      "library": "Bibliothèque",
+      "mosque": "Mosquée",
+      "gm": "Maintenance"
+    },
+    "togglePanel": "Afficher ou masquer le panneau"
+  },
+  "feedbackPage": {
+    "sub": "Vous avez trouvé un problème sur Baousala ou vous avez une idée pour l’améliorer ? Dites-le à l’équipe Baousala.",
+    "tabs": {
+      "send": "Envoyer un avis",
+      "inbox": "Boîte de réception"
+    },
+    "adminOnly": "Admin uniquement",
+    "where": "Quelle partie du site ?",
+    "kind": "Quel type d’avis ?",
+    "message": "Votre message",
+    "messagePh": "Décrivez ce qui s’est passé, ce que vous attendiez, ou votre idée…",
+    "sections": {
+      "landing": "Page d’accueil publique",
+      "login": "Connexion / inscription",
+      "home": "Accueil",
+      "ask": "Demander à Baousala",
+      "radar": "Radar d’opportunités",
+      "schedule": "Vérif. emploi du temps",
+      "speakup": "Exprimez-vous",
+      "map": "Carte du campus",
+      "safety": "Sécurité",
+      "profile": "Profil",
+      "other": "Autre"
+    },
+    "kinds": {
+      "bug": "Quelque chose ne marche pas",
+      "idea": "Idée / amélioration",
+      "praise": "Quelque chose que j’aime"
+    },
+    "send": "Envoyer",
+    "sending": "Envoi…",
+    "thanks": "Merci ! Votre avis a été envoyé à l’équipe Baousala.",
+    "another": "Envoyer un autre avis",
+    "inboxEmpty": "Aucun avis pour l’instant.",
+    "markDone": "Marquer comme traité",
+    "markNew": "Marquer comme nouveau",
+    "done": "Traité",
+    "new": "Nouveau",
+    "from": "De",
+    "errors": {
+      "tooMany": "Vous envoyez trop vite. Attendez {{min}} min.",
+      "generic": "Une erreur est survenue. Réessayez."
+    }
+  },
+  "profile": {
+    "title": "Votre profil",
+    "sub": "Gérez vos informations, votre sécurité, votre confidentialité et vos préférences.",
+    "menu": "Gérer votre profil",
+    "nav": {
+      "personal": "Informations personnelles",
+      "security": "Sécurité",
+      "privacy": "Données & confidentialité",
+      "prefs": "Préférences",
+      "connected": "Comptes connectés"
+    },
+    "personal": {
+      "title": "Informations personnelles",
+      "name": "Nom complet",
+      "email": "E-mail",
+      "role": "Type de compte",
+      "office": "Bureau",
+      "memberSince": "Membre depuis",
+      "save": "Enregistrer",
+      "saved": "Enregistré",
+      "emailNote": "Votre e-mail AUI ne peut pas être modifié."
+    },
+    "security": {
+      "title": "Sécurité",
+      "password": "Changer le mot de passe",
+      "current": "Mot de passe actuel",
+      "new": "Nouveau mot de passe",
+      "confirm": "Confirmer le nouveau mot de passe",
+      "change": "Changer le mot de passe",
+      "changed": "Mot de passe changé. Vos autres appareils ont été déconnectés.",
+      "msNote": "Vous vous connectez avec Microsoft 365 (démo) : il n’y a pas de mot de passe Baousala à changer.",
+      "badCurrent": "Votre mot de passe actuel est incorrect.",
+      "same": "Choisissez un mot de passe différent de l’actuel",
+      "devices": "Vos appareils",
+      "devicesSub": "Où vous êtes connecté en ce moment.",
+      "thisDevice": "Cet appareil",
+      "since": "Connecté le {{date}}",
+      "signOutOthers": "Se déconnecter de tous les autres appareils",
+      "signedOut": "{{n}} autre(s) appareil(s) déconnecté(s).",
+      "none": "Aucun autre appareil."
+    },
+    "privacy": {
+      "title": "Données & confidentialité",
+      "promise": "Vos données vous appartiennent. Pas à AUI. Pas à nous.",
+      "outlook": "Accès à Outlook pour le Radar d’opportunités",
+      "outlookOn": "Baousala peut lire votre boîte mail et votre calendrier pour trouver des opportunités.",
+      "outlookOff": "Désactivé : le Radar d’opportunités est verrouillé.",
+      "turnOn": "Activer",
+      "turnOff": "Désactiver",
+      "download": "Télécharger vos données",
+      "downloadSub": "Un fichier avec votre compte, vos intérêts, votre emploi du temps, vos messages Exprimez-vous signés et vos avis.",
+      "downloadBtn": "Télécharger (JSON)",
+      "delete": "Supprimer votre compte",
+      "deleteSub": "Supprime définitivement votre compte, vos intérêts, votre emploi du temps, vos messages signés et vos avis. Les messages anonymes n’ont jamais été liés à vous.",
+      "deleteBtn": "Supprimer mon compte",
+      "deleteConfirm": "Tapez DELETE pour confirmer",
+      "deletePw": "Votre mot de passe",
+      "deleteFinal": "Supprimer définitivement",
+      "cancel": "Annuler",
+      "confirmError": "Tapez DELETE en majuscules.",
+      "noHealth": "Baousala n’enregistre jamais d’informations de santé ou de santé mentale."
+    },
+    "prefs": {
+      "title": "Préférences",
+      "language": "Langue",
+      "languageSub": "Change aussi la langue de tout le site.",
+      "notifications": "Notifications du navigateur",
+      "notifOn": "Activées – une alerte pour chaque nouvelle opportunité.",
+      "notifOff": "Désactivées",
+      "notifBlocked": "Bloquées dans les réglages du navigateur.",
+      "enable": "Activer",
+      "interests": "Vos intérêts du Radar d’opportunités",
+      "editInterests": "Modifier dans le Radar"
+    },
+    "connected": {
+      "title": "Comptes connectés",
+      "microsoft": "Microsoft 365",
+      "msDemo": "Démo : connecté à une boîte mail AUI d’exemple en attendant l’accord du service informatique.",
+      "msPassword": "Non connecté. Vous vous connectez avec votre mot de passe Baousala.",
+      "provider": "Méthode de connexion",
+      "passwordProvider": "E-mail AUI et mot de passe",
+      "microsoftProvider": "Microsoft 365 (démo)"
+    }
+  },
+  "dashboard": {
+    "morning": "Bonjour",
+    "afternoon": "Bon après-midi",
+    "evening": "Bonsoir",
+    "sub": "Voici votre journée à AUI.",
+    "askPh": "Posez une question sur AUI à Baousala…",
+    "chipOpps": "opportunités pour vous",
+    "chipClasses": "cours aujourd’hui",
+    "chipClashes": "conflits",
+    "deadline": "Prochaine date limite",
+    "today": "Aujourd’hui",
+    "opps": "Opportunités pour vous",
+    "speak": "Mes envois Exprimez-vous",
+    "shortcuts": "Toutes les sections",
+    "open": "Ouvrir",
+    "seeAll": "Tout voir",
+    "next": "Suivant",
+    "radarLocked": "Le Radar est désactivé. Activez l’accès à Outlook dans votre profil pour voir vos dates limites ici.",
+    "noDeadline": "Aucune date limite à venir dans vos opportunités.",
+    "pickInterests": "Choisissez vos intérêts dans le Radar d’opportunités pour voir ce qui compte pour vous.",
+    "noOpps": "Rien ne correspond à vos intérêts pour l’instant.",
+    "noSchedule": "Ajoutez vos cours dans Vérif. emploi du temps pour voir votre journée ici.",
+    "freeToday": "Pas de cours aujourd’hui. 🎉",
+    "clashWarn": "{{n}} conflit(s) avec vos cours – ex. {{event}}",
+    "emergency": "Urgence ?",
+    "emergencySub": "Quelqu’un est malade, blessé ou en danger : appelez d’abord la Sécurité.",
+    "safetyLink": "Que faire",
+    "speakEmpty": "Vous n’avez encore rien signalé."
+  },
+  "theme": {
+    "title": "Apparence",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Comme mon ordinateur"
+  },
+  "errors": {
+    "title": "Cette page a rencontré un problème",
+    "body": "Une erreur est survenue lors de l’affichage. Rechargez la page ou revenez à l’accueil.",
+    "reload": "Recharger"
+  }
+}

@@ -1,0 +1,29 @@
+# Secrets: never commit these
+.env
+*.env
+!.env.example
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/data/*.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ask Baousala local model + built knowledge base (rebuild with backend/scripts/build_kb.py)
+backend/data/models/
+backend/data/kb/
+
+# Kept out of the PUBLIC repository (private data / copyrighted copies)
+backend/demo_accounts.md
+backend/data/sample_inbox.json
+research/sources/aui_student_handbook_2026_2027.txt
+frontend/public/data/*.tmp

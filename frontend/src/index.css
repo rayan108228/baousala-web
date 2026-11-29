@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* AUI colours, taken from aui.ma */
+@theme {
+  --color-aui-green: #1A5632;
+  --color-aui-green-dark: #10391F;
+  --color-aui-green-soft: #E8F0EA;
+  --color-aui-gold: #F7C668;
+  --color-aui-amber: #F5B335;
+  --color-aui-orange: #C2531A;
+  --color-aui-teal: #00806E;
+  --color-aui-magenta: #AB004F;
+  --color-aui-navy: #201747;
+  --color-ink: #1D1D1B;
+  --color-slate: #425B76;
+  --color-paper: #F7F6F2;
+  --color-surface: #FFFFFF;   /* cards, panels and inputs (dark in dark mode) */
+  --color-line: #E4E3DC;
+
+  /* Source Sans 3 is Adobe's free sister font of Myriad (AUI's font). */
+  --font-sans: "Source Sans 3 Variable", "Segoe UI", system-ui, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Dark mode: the same classes, different colour values */
+@custom-variant dark (&:where(.dark, .dark *));
+.dark {
+  color-scheme: dark;
+  --color-surface: #141C17;
+  --color-paper: #0C120E;
+  --color-ink: #E6ECE8;
+  --color-slate: #A3B1AA;
+  --color-line: #27332C;
+  --color-aui-green: #2E8B57;
+  --color-aui-green-dark: #1F6B41;
+  --color-aui-green-soft: #17301F;
+  --color-aui-navy: #7A72CC;
+  --color-red-50: #2B1515;
+  --color-red-100: #3A1A1A;
+  --color-red-200: #5C2828;
+  --color-red-700: #F3A1A1;
+}
+.dark .prose-baousala strong { color: #8FDCAE; }
+.dark .campus-marker-detail { background: rgba(20, 28, 23, .95); color: var(--color-ink); }
+
+html {
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  transition: background-color .3s, color .3s;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+html[dir="rtl"] body {
+  font-family: var(--font-arabic);
+}
+
+/* Visible keyboard focus everywhere (accessibility) */
+:focus-visible {
+  outline: 3px solid var(--color-aui-gold);
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+/* Hide the scrollbar of the horizontal menu on small screens */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Ask Baousala answers (Markdown) */
+.prose-baousala > * + * { margin-top: 0.6em; }
+.prose-baousala ul { list-style: disc; padding-inline-start: 1.25em; }
+.prose-baousala ol { list-style: decimal; padding-inline-start: 1.25em; }
+.prose-baousala li + li { margin-top: 0.25em; }
+.prose-baousala strong { color: var(--color-aui-green-dark); font-weight: 700; }
+.prose-baousala h1, .prose-baousala h2, .prose-baousala h3 { font-weight: 700; font-size: 1.05em; }
+.prose-baousala table { width: 100%; border-collapse: collapse; font-size: 0.92em; }
+.prose-baousala th, .prose-baousala td { border: 1px solid var(--color-line); padding: 0.35em 0.6em; text-align: start; }
+
+/* Campus map labels: a number badge; the details appear when zoomed in (.map-detail) */
+.campus-marker { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: 0; padding: 0; cursor: pointer; font-family: var(--font-sans); }
+html[dir="rtl"] .campus-marker { font-family: var(--font-arabic); }
+.campus-marker-badge { min-width: 24px; padding: 2px 7px; border-radius: 999px; background: var(--c); color: #fff; font-size: 12px; font-weight: 700; line-height: 18px; text-align: center; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.35); border: 2px solid rgba(255,255,255,.9); transition: transform .15s; }
+.campus-marker:hover .campus-marker-badge { transform: scale(1.12); }
+.campus-marker-detail { display: none; max-width: 190px; padding: 5px 8px; border-radius: 10px; background: rgba(255,255,255,.95); color: #1D1D1B; font-size: 11px; line-height: 1.3; text-align: start; box-shadow: 0 4px 14px rgba(0,0,0,.25); order: -1; }
+.map-detail .campus-marker-detail { display: block; }
+.maplibregl-ctrl-attrib { font-size: 10px; }
+/* Map: minor buildings only appear when zoomed in; sports/landmark points are small dots until then */
+.campus-marker--minor { display: none; }
+.map-mid .campus-marker--minor { display: flex; }
+.campus-marker--poi .campus-marker-badge { font-size: 0; min-width: 16px; width: 16px; height: 16px; padding: 0; }
+.map-mid .campus-marker--poi .campus-marker-badge { font-size: 12px; width: auto; height: auto; padding: 2px 7px; }
+
+/* Dark mode contrast tweaks for a few tinted badges and hint boxes */
+.dark .text-aui-green-dark { color: #8FDCAE; }
+.dark .bg-aui-gold\/40, .dark .bg-aui-gold\/30, .dark .bg-aui-gold\/25 { background-color: rgb(247 198 104 / 0.16); }
+.dark .bg-aui-gold\/40.text-aui-orange, .dark .bg-aui-gold\/30.text-aui-orange, .dark .bg-aui-gold\/25.text-aui-orange { color: #F7C668; }
